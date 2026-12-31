@@ -1,0 +1,13 @@
+MarkDawn Voice
+© 2026 Diego Cano. All rights reserved.
+
+MarkDawn Voice, its sound engine (voice/motor.wasm), the recordings in voice/audio, the pictures of its windows in voice/img and the home page trial are not covered by the GPL license of the rest of this repository. You can use them on markdawn.net; please don't copy, modify or redistribute them.
+
+Exceptions:
+- voice/rescate: MIT or Apache 2.0 (see that folder).
+- voice/letra: the Inter typeface, SIL Open Font License 1.1 (https://openfontlicense.org), © The Inter Project Authors (https://github.com/rsms/inter).
+
+---
+
+MarkDawn Voice, su motor de sonido (voice/motor.wasm), las grabaciones de voice/audio, las imágenes de sus ventanas en voice/img y la prueba de la portada no llevan la licencia GPL del resto de este repositorio. Se pueden usar en markdawn.net, pero no copiar, modificar ni redistribuir.
+Excepciones: voice/rescate (MIT o Apache 2.0) y voice/letra (tipografía Inter, SIL Open Font License 1.1).

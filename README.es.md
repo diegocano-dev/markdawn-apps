@@ -192,6 +192,8 @@ Este proyecto **no acepta contribuciones de código** (pull requests). Si tienes
 
 ## Licencia
 
+**MarkDawn Voice** (la carpeta `voice/` y su prueba en la portada) no lleva licencia GPL: ver [voice/LICENSE.txt](voice/LICENSE.txt).
+
 © 2026 Diego Cano. Desde noviembre de 2026, las versiones nuevas se publican con la licencia [GNU General Public License v3](LICENSE): puedes usarlas, estudiarlas, compartirlas y modificarlas libremente, pero cualquier versión que distribuyas también debe ser GPL v3, con su código fuente. Las versiones publicadas antes siguen con la licencia MIT.
 
 **MarkDawn** y su logotipo son marcas del autor: las versiones modificadas deben usar otro nombre.
